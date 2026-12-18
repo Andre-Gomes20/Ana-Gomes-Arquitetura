@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Ana Gomes Arquitetura | Do primeiro imóvel ao lar dos sonhos</title>
   <meta name="description" content="Projetos autorais online que unem estética, funcionalidade e bem-estar para transformar espaços em experiências.">
+  <link rel="icon" type="image/jpeg" href="images/icon.jpeg">
   <link rel="stylesheet" href="style/style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -104,7 +105,7 @@
         <p>Acredita que a arquitetura vai além da estética: um bom projeto é aquele que melhora a forma como as pessoas vivem, otimiza a rotina e permanece relevante ao longo do tempo.</p>
       </div>
       <div class="arquiteta-img">
-        <img src="images/arquiteta.jpg" alt="Ana Beatriz Gomes, arquiteta">
+        <img src="images/arquiteta2.jpeg" alt="Ana Beatriz Gomes, arquiteta">
       </div>
     </div>
   </section>
@@ -149,7 +150,12 @@
             <i class="fas fa-chevron-down"></i>
           </button>
           <div class="faq-answer">
-            <p>O processo começa com uma conversa para entender suas necessidades e desejos. Em seguida, desenvolvemos o conceito, apresentamos as opções e refinamos até o detalhamento final, com acompanhamento em todas as etapas.</p>
+
+            <p>O desenvolvimento do projeto acontece em etapas, de forma organizada e colaborativa. Inicialmente, realizamos um briefing para compreender suas necessidades, rotina, preferências e expectativas.</p>
+            <p>A partir dessas informações, desenvolvemos o estudo preliminar e o anteprojeto, definindo a distribuição dos espaços, as soluções arquitetônicas e a identidade visual do imóvel.</p>
+            <p>Após sua aprovação, elaboramos os desenhos técnicos e detalhamentos necessários para a execução, conforme o escopo contratado.</p>
+            <p>Ao longo de todo o processo, você participa das decisões e acompanha a evolução do projeto, garantindo que cada escolha esteja alinhada às suas necessidades e expectativas.</p>
+      
           </div>
         </div>
         <div class="faq-item">
@@ -176,7 +182,7 @@
             <i class="fas fa-chevron-down"></i>
           </button>
           <div class="faq-answer">
-            <p>O valor varia de acordo com o tipo, tamanho e complexidade do projeto. Entre em contato para receber uma proposta personalizada e sem compromisso.</p>
+            <p>O valor varia de acordo com o tipo, tamanho e complexidade do projeto. Entre em contato para receber uma proposta personalizada.</p>
           </div>
         </div>
       </div>
@@ -200,7 +206,7 @@
         <div class="contato-card">
           <h3>Falar no WhatsApp</h3>
           <p>Ideal para tirar dúvidas ou conversar sobre seu projeto.</p>
-          <a href="https://wa.me/5514998094179" target="_blank" rel="noopener" class="btn btn-whatsapp">
+          <a href="https://wa.me/5514998094179" target="_blank" rel="noopener" class="btn btn-whatsapp js-external-link">
             <i class="fab fa-whatsapp"></i> ABRIR WHATSAPP
           </a>
         </div>
@@ -208,10 +214,10 @@
           <h3>Solicitar uma proposta</h3>
           <p>Escolha o tipo de projeto e preencha o formulário para receber uma proposta personalizada.</p>
           <div class="contato-buttons">
-            <a href="https://wa.me/5514998094179?text=Olá! Gostaria de solicitar uma proposta de Projeto Arquitetônico." target="_blank" rel="noopener" class="btn btn-primary">
+            <a href="https://forms.gle/Qq2mTFD2KULkMQWL9" target="_blank" rel="noopener" class="btn btn-primary js-external-link">
               PROJETO ARQUITETÔNICO
             </a>
-            <a href="https://wa.me/5514998094179?text=Olá! Gostaria de solicitar uma proposta de Projeto de Interiores." target="_blank" rel="noopener" class="btn btn-primary">
+            <a href="https://forms.gle/By4WtrRUVCEHtpDYA" target="_blank" rel="noopener" class="btn btn-primary js-external-link">
               PROJETO DE INTERIORES
             </a>
           </div>
@@ -231,9 +237,6 @@
         <a target="_blank" href="https://pin.it/5tgPOdjRt" aria-label="Pinterest" class="social-item">
           <i class="fab fa-pinterest-p"></i>
         </a>
-        <a target="_blank" href="https://www.linkedin.com/in/ana-beatriz-gomes-454097235?utm_source=share_via&utm_content=profile&utm_medium=member_ios" aria-label="LinkedIn" class="social-item">
-          <i class="fab fa-linkedin-in"></i>
-        </a>
         <a target="_blank" href="https://www.facebook.com/61568629200057/" aria-label="Facebook" class="social-item">
           <i class="fab fa-facebook-f"></i>
         </a>
@@ -246,6 +249,10 @@
       <p class="footer-copy">© 2026 Ana Gomes Arquitetura. Todos os direitos reservados.</p>
     </div>
   </footer>
+
+  <a href="https://wa.me/5514998094179" target="_blank" rel="noopener" class="whatsapp-float js-external-link" aria-label="Falar pelo WhatsApp">
+    <i class="fab fa-whatsapp" aria-hidden="true"></i>
+  </a>
 
   <script>
     // Menu mobile
@@ -265,6 +272,14 @@
         navLinks.classList.remove('active');
         menuToggle.querySelector('i').classList.add('fa-bars');
         menuToggle.querySelector('i').classList.remove('fa-times');
+      });
+    });
+
+    // Abrir formulários e WhatsApp por evento JavaScript
+    document.querySelectorAll('.js-external-link').forEach(link => {
+      link.addEventListener('click', event => {
+        event.preventDefault();
+        window.open(link.href, '_blank', 'noopener,noreferrer');
       });
     });
 

@@ -45,6 +45,34 @@ a {
   color: inherit;
 }
 
+.whatsapp-float {
+  position: fixed;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #25d366;
+  color: #fff;
+  font-size: 2rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  transition: var(--transition);
+}
+
+.whatsapp-float:hover {
+  background: #1da851;
+  transform: translateY(-3px);
+}
+
+.whatsapp-float:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
 /* ========== HEADER ========== */
 .header {
   position: fixed;
@@ -526,7 +554,7 @@ section {
 }
 
 .faq-item.active .faq-answer {
-  max-height: 200px;
+  max-height: none;
 }
 
 .faq-answer p {
