@@ -11,6 +11,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <!-- Medição e consentimento: GTM é carregado somente após uma escolha positiva. -->
+  <script src="script/medicao.js"></script>
   </head>
 <body>
   <!-- HEADER -->
@@ -198,15 +200,15 @@
       </div>
 
       <div class="contato-info" style="margin-bottom: 2.5rem;">
-        <a href="tel:+5514998094179"><i class="fas fa-phone"></i> (14) 99809-4179</a>
-        <a href="mailto:anagomesarquitetura@gmail.com"><i class="fas fa-envelope"></i> anagomesarquitetura@gmail.com</a>
+        <a href="tel:+5514998094179" data-aga-event="click_telefone" data-aga-position="contato"><i class="fas fa-phone"></i> (14) 99809-4179</a>
+        <a href="mailto:anagomesarquitetura@gmail.com" data-aga-event="click_email" data-aga-position="contato"><i class="fas fa-envelope"></i> anagomesarquitetura@gmail.com</a>
       </div>
 
       <div class="contato-grid">
         <div class="contato-card">
           <h3>Falar no WhatsApp</h3>
           <p>Ideal para tirar dúvidas ou conversar sobre seu projeto.</p>
-          <a href="https://wa.me/5514998094179" target="_blank" rel="noopener" class="btn btn-whatsapp js-external-link">
+          <a href="https://wa.me/5514998094179" target="_blank" rel="noopener" class="btn btn-whatsapp js-external-link" data-aga-event="click_whatsapp" data-aga-position="contato">
             <i class="fab fa-whatsapp"></i> ABRIR WHATSAPP
           </a>
         </div>
@@ -214,10 +216,10 @@
           <h3>Solicitar uma proposta</h3>
           <p>Escolha o tipo de projeto e preencha o formulário para receber uma proposta personalizada.</p>
           <div class="contato-buttons">
-            <a href="https://forms.gle/Qq2mTFD2KULkMQWL9" target="_blank" rel="noopener" class="btn btn-primary js-external-link">
+            <a href="https://forms.gle/Qq2mTFD2KULkMQWL9" data-aga-event="click_arquitetura" data-aga-position="contato" target="_blank" rel="noopener" class="btn btn-primary js-external-link">
               PROJETO ARQUITETÔNICO
             </a>
-            <a href="https://forms.gle/By4WtrRUVCEHtpDYA" target="_blank" rel="noopener" class="btn btn-primary js-external-link">
+            <a href="https://forms.gle/By4WtrRUVCEHtpDYA" data-aga-event="click_interiores" data-aga-position="contato" target="_blank" rel="noopener" class="btn btn-primary js-external-link">
               PROJETO DE INTERIORES
             </a>
           </div>
@@ -231,13 +233,13 @@
     <div class="container">
       <p style="font-size: 0.85rem; letter-spacing: 0.15em; color: var(--text-muted); margin-bottom: 1.5rem;">ACOMPANHE NOSSO TRABALHO</p>
       <div class="footer-social">
-        <a target="_blank" href="https://www.instagram.com/anagomesarquitetura?stkn=MXgxdzVxYTRlYWF4Mg%3D%3D&utm_source=qr" aria-label="Instagram" class="social-item">
+        <a target="_blank" href="https://www.instagram.com/anagomesarquitetura?stkn=MXgxdzVxYTRlYWF4Mg%3D%3D&utm_source=qr" aria-label="Instagram" class="social-item" data-aga-event="click_instagram" data-aga-position="rodape">
           <i class="fab fa-instagram"></i>
         </a>
-        <a target="_blank" href="https://pin.it/5tgPOdjRt" aria-label="Pinterest" class="social-item">
+        <a target="_blank" href="https://pin.it/5tgPOdjRt" aria-label="Pinterest" class="social-item" data-aga-event="click_pinterest" data-aga-position="rodape">
           <i class="fab fa-pinterest-p"></i>
         </a>
-        <a target="_blank" href="https://www.facebook.com/61568629200057/" aria-label="Facebook" class="social-item">
+        <a target="_blank" href="https://www.facebook.com/61568629200057/" aria-label="Facebook" class="social-item" data-aga-event="click_facebook" data-aga-position="rodape">
           <i class="fab fa-facebook-f"></i>
         </a>
       </div>
@@ -246,13 +248,34 @@
           <div class="logo-icon"><img src="images/logo_principal.png" alt="Ana Gomes Arquitetura"></div>
         </a>
       </div>
+      <div class="aga-privacy-links">
+        <a href="privacidade.html">Política de privacidade</a>
+        <button type="button" id="aga-cookie-open">Preferências de cookies</button>
+      </div>
       <p class="footer-copy">© 2026 Ana Gomes Arquitetura. Todos os direitos reservados.</p>
     </div>
   </footer>
 
-  <a href="https://wa.me/5514998094179" target="_blank" rel="noopener" class="whatsapp-float js-external-link" aria-label="Falar pelo WhatsApp">
+  <a href="https://wa.me/5514998094179" target="_blank" rel="noopener" class="whatsapp-float js-external-link" data-aga-event="click_whatsapp" data-aga-position="flutuante" aria-label="Falar pelo WhatsApp">
     <i class="fab fa-whatsapp" aria-hidden="true"></i>
   </a>
+
+  <!-- Preferências de privacidade: sem bloquear a navegação nem os contatos. -->
+  <section class="aga-cookie" id="aga-cookie-banner" aria-labelledby="aga-cookie-title" hidden>
+    <h2 id="aga-cookie-title">Sua privacidade</h2>
+    <p>Usamos cookies opcionais para entender as visitas ao site e medir nossos anúncios. Você pode aceitá-los, recusá-los ou escolher suas preferências. <a href="privacidade.html">Saiba mais</a>.</p>
+    <div id="aga-cookie-options" hidden>
+      <label class="aga-cookie-option"><input type="checkbox" id="aga-cookie-analytics"> <span><strong>Análise de audiência</strong><small>Ajuda a entender visitas e cliques no site.</small></span></label>
+      <label class="aga-cookie-option"><input type="checkbox" id="aga-cookie-ads"> <span><strong>Medição de anúncios</strong><small>Ajuda a avaliar o desempenho dos anúncios, sem personalização publicitária.</small></span></label>
+      <button type="button" class="aga-cookie-button" id="aga-cookie-save">Salvar preferências</button>
+    </div>
+    <div class="aga-cookie-actions">
+      <button type="button" class="aga-cookie-button" id="aga-cookie-reject">Recusar opcionais</button>
+      <button type="button" class="aga-cookie-button" id="aga-cookie-accept">Aceitar opcionais</button>
+      <button type="button" class="aga-cookie-button aga-cookie-settings" id="aga-cookie-settings" aria-expanded="false" aria-controls="aga-cookie-options">Personalizar</button>
+    </div>
+    <p class="aga-cookie-note">Você pode alterar sua escolha a qualquer momento no rodapé.</p>
+  </section>
 
   <script>
     // Menu mobile
